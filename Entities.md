@@ -97,6 +97,9 @@ Found in Mangrove Waters.
 ### Motor Boat
 Unknown.
 
+### Muckdiver
+Found in Swamp waters.
+
 ### Murk Eel
 Found in Jungle waters.
 
