@@ -22,7 +22,7 @@
 ![Feral Dog Paw](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/feral_dog_paw.png)
 
 ### Forest Hare Foot
-![Forest Hare Foot](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/forest_hare_foot.png)
+![Forest Hare Foot](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/forrest_hare_foot.png)
 
 ### Fox Tail
 ![Fox Tail](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/fox_tail.png)
