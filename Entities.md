@@ -6,6 +6,8 @@
 
 ### Caiman
 
+### Cannibal
+
 ### Cannibal King
 
 ### Crocodile
@@ -14,11 +16,21 @@
 
 ### Desert Taratula Large
 
+### Dog
+
 ### Elk
 
 ### Frog
 
 ### Hyena
+
+## Insects
+
+### Butterfly
+### Dragonfly
+### Firefly
+### Fly
+### Mosquito
 
 ### Larva
 
@@ -30,6 +42,8 @@
 
 ### Polar Worg Bear
 
+### Propane Tank
+
 ### Rat
 
 ### Raven
@@ -39,6 +53,8 @@
 ### Safari Jeep
 
 ### Seagull
+
+## Skeletons
 
 ### Spider
 
