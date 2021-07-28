@@ -17,14 +17,18 @@ Unknown.
 Found on land in the Jungle, Wetlands and Marshlands.
 [Caiman Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#caiman-leather)
 
+***
+
 ### Cannibal
 Found in the Jungle in various forms such as Cannibals, Children of the Moon.
+
+***
 
 ### Cannibal King
 Unknown. Possibly located in Jungle.
 
 ### Crazed Hiker
-Found in a Valley in Pine Forest
+Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
 
 ### Desert Taratula
@@ -56,12 +60,14 @@ Found in Pine Forest.
 [Forest Hare Foot](https://github.com/Sheumais/Tameless/wiki/Item-drops#forest-hare-foot)
 
 ### Fox
-Found in Pine Forest
+Found in Pine Forest.
 [Fox Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#fox-tail)
 
 ### Hyena
 Unknown.
 [Hyena Hide](https://github.com/Sheumais/Tameless/wiki/Item-drops#hyena-hide)
+
+***
 
 ## Insects
 
@@ -77,12 +83,15 @@ Unknown.
 ### Mosquito
 Found in Jungle, Swamp and Mangroves.
 
+***
+
+
 ### Larva
 Found in Jungle.
 [Larva Goo](https://github.com/Sheumais/Tameless/wiki/Item-drops#larva-goo)
 
 ### Mangrove Pig
-Found in Mangrove Waters
+Found in Mangrove Waters.
 [Mangrove Pig Snout](https://github.com/Sheumais/Tameless/wiki/Item-drops#mangrove-pig-snout)
 
 ### Motor Boat
@@ -130,9 +139,13 @@ Unknown. Teasers at spawn.
 Found at beach locations around the map.
 [Gull Beak](https://github.com/Sheumais/Tameless/wiki/Item-drops#gull-beak)
 
+***
+
 ## Skeletons
 
 Currently there are many skeletons. TODO: Compile list
+
+***
 
 ### Snow Fox
 Found in Snow.
