@@ -15,9 +15,6 @@
 ### Coffee Mug
 ![Coffee Mug](https://github.com/Sheumais/Tameless/blob/main/Scrap/coffee_mug.png)
 
-### Tameless Coin
-
-
 ### Dog Tag
 ![Dog Tag](https://github.com/Sheumais/Tameless/blob/main/Scrap/dog_tags.png)
 
