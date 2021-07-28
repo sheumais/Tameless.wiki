@@ -1,1 +1,1 @@
-Found a problem or have a suggestion? Create an issue. Wiki by TheMrPancake
+Found a problem or have a suggestion? Create an issue. Wiki by TheMrPancake#7260
