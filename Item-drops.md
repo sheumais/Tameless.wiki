@@ -10,7 +10,7 @@
 ![Black Raven Feather](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/black_raven_feather.png)
 
 ### Caiman Leather
-![Caimen Leather](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/caimen_leather.png)
+![Caiman Leather](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/caiman_leather.png)
 
 ### Elk Antlers
 ![Elk Antlers](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/elk_antlers.png)
