@@ -2,11 +2,20 @@
 
 ## A list of all the entities in the world, as well as an example image, location(s) description and list of drops.
 
+### Alligator // Crocodile (Interchangeably used in RP Files)
+Found in Jungle, Wetlands and Marshlands waters.
+[Alligator Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#alligator-leather)
+
 ### Bike
 Found in bike shops around the world. One at spawn next to tourist center. (Currently unavailable)
 
+### Bat
+Unknown.
+[Bat Ears](https://github.com/Sheumais/Tameless/wiki/Item-drops#bat-ears)
+
 ### Caiman
 Found on land in the Jungle, Wetlands and Marshlands.
+[Caiman Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#caiman-leather)
 
 ### Cannibal
 Found in the Jungle in various forms such as Cannibals, Children of the Moon.
@@ -14,23 +23,45 @@ Found in the Jungle in various forms such as Cannibals, Children of the Moon.
 ### Cannibal King
 Unknown. Possibly located in Jungle.
 
-### Crocodile
-Found in Jungle, Wetlands and Marshlands waters.
+### Crazed Hiker
+Found in a Valley in Pine Forest
+[Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
 
 ### Desert Taratula
 Found in Desert.
+[Taratula Chitin](https://github.com/Sheumais/Tameless/wiki/Item-drops#taratula-chitin)
 
 ### Desert Taratula Large
 Found in Desert.
+[Taratula Large Chitin](https://github.com/Sheumais/Tameless/wiki/Item-drops#taratula-large-chitin)
 
 ### Elk
 Found in Pines Forest.
+[Elk Antlers](https://github.com/Sheumais/Tameless/wiki/Item-drops#elk-antlers)
+
+### Ewukah Whale Hunter
+Found in Ewukah Village in Snow.
+[Ewukah Whale Fat](https://github.com/Sheumais/Tameless/wiki/Item-drops#ewukah-whale-fat)
 
 ### Frog
 Found mainly in Swamp.
+[Frog Leg](https://github.com/Sheumais/Tameless/wiki/Item-drops#frog-leg)
+
+### Feral Dog
+Found in Pine Forest.
+[Feral Dog Paw](https://github.com/Sheumais/Tameless/wiki/Item-drops#feral-dog-paw)
+
+### Forest Hare
+Found in Pine Forest.
+[Forest Hare Foot](https://github.com/Sheumais/Tameless/wiki/Item-drops#forest-hare-foot)
+
+### Fox
+Found in Pine Forest
+[Fox Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#fox-tail)
 
 ### Hyena
 Unknown.
+[Hyena Hide](https://github.com/Sheumais/Tameless/wiki/Item-drops#hyena-hide)
 
 ## Insects
 
@@ -40,6 +71,7 @@ Found in all locations.
 Found in all locations.
 ### Firefly
 Found in Mangroves.
+[Glowing Abdomen](https://github.com/Sheumais/Tameless/wiki/Item-drops#glowing-abdomen)
 ### Fly
 Unknown.
 ### Mosquito
@@ -47,6 +79,11 @@ Found in Jungle, Swamp and Mangroves.
 
 ### Larva
 Found in Jungle.
+[Larva Goo](https://github.com/Sheumais/Tameless/wiki/Item-drops#larva-goo)
+
+### Mangrove Pig
+Found in Mangrove Waters
+[Mangrove Pig Snout](https://github.com/Sheumais/Tameless/wiki/Item-drops#mangrove-pig-snout)
 
 ### Motor Boat
 Unknown.
@@ -54,8 +91,20 @@ Unknown.
 ### Murk Eel
 Found in Jungle waters.
 
+### Ocelot
+Unknown.
+[Ocelot Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#ocelot-tail)
+
+### Panda
+Unknown.
+
 ### Piranha
 Found in Jungle Waters.
+[Piranha Skeleton](https://github.com/Sheumais/Tameless/wiki/Item-drops#piranha-skeleton)
+
+### Polar Bear
+Found in Snow Highlands and Ice Sheets.
+[Polar Bear Hide](https://github.com/Sheumais/Tameless/wiki/Item-drops#polar-bear-hide)
 
 ### Polar Worg Bear
 Found in Snow Highlands.
@@ -66,45 +115,58 @@ Found in most places.
 ### Rat
 Unknown.
 
-### Raven
+### Raven (Black)
 Found around the Bird walkway.
+[Black Raven Feather](https://github.com/Sheumais/Tameless/wiki/Item-drops#black-raven-feather)
 
 ### Root Tentacle
 Found in Jungle.
+[Twisting Root](https://github.com/Sheumais/Tameless/wiki/Item-drops#twisting-root)
 
 ### Safari Jeep
 Unknown. Teasers at spawn.
 
 ### Seagull
 Found at beach locations around the map.
+[Gull Beak](https://github.com/Sheumais/Tameless/wiki/Item-drops#gull-beak)
 
 ## Skeletons
 
 Currently there are many skeletons. TODO: Compile list
+
+### Snow Fox
+Found in Snow.
+[Snow Fox Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#snow-fox-tail)
+
+### Snowshoe Hare
+Found in Snow.
+[Snowshoe Hare Foot](https://github.com/Sheumais/Tameless/wiki/Item-drops#snowshoe-hare-foot)
 
 ### Spider
 Unknown.
 
 ### Turtle
 Found in Mangrove waters.
+[Turtle Shell](https://github.com/Sheumais/Tameless/wiki/Item-drops#turtle-shell)
 
 ### Underlord
 Found in a cave in the Snow.
 
 ### Vasko Whale
 Found in the waters next to spawn.
+Aqua Essence (Unavailable currently)
 
 ### Wastewalker
 Found on ice sheets in the Snow.
+[Wastewalker Ivory](https://github.com/Sheumais/Tameless/wiki/Item-drops#wastewalker-ivory)
 
 ### Werewolf
 Unknown.
 
 ### White Raven
 Found around the Bird walkway.
+[White Raven Feather](https://github.com/Sheumais/Tameless/wiki/Item-drops#white-raven-feather)
 
 ### Worg Bear
 Found in Pines Forest.
-
-### Wolf
-Unknown.
+[Worgbear Femur](https://github.com/Sheumais/Tameless/wiki/Item-drops#worgbear-femur)
