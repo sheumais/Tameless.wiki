@@ -72,3 +72,19 @@
 ### Taratula Large Chitin
 ![Taratula Large Chitin](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/kevantula_chitin.png)
 
+### Turtle Shell
+![Turtle Shell](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/turtle_shell.png)
+
+### Twisting Root
+![Twisting Root](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/twisting_root.png)
+
+### Wastewalker Ivory
+![Wastewalker Ivory](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/wastewalker_ivory.png)
+
+### White Raven Feather
+![White Raven Feather](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/white_raven_feather.png)
+
+### Worgbear Femur
+![Worgbear Femur](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/worgbear_femur.png)
+
+
