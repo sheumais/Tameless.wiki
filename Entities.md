@@ -1,6 +1,6 @@
 # Entities
 
-## A list of all the entities in the world, as well as an example image and location(s) description
+## A list of all the entities in the world, as well as an example image, location(s) description and list of drops.
 
 ### Bike
 
