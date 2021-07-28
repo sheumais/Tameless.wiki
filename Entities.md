@@ -1,55 +1,55 @@
-### Entities
+# Entities
 
 ## A list of all the entities in the world, as well as an example image and location(s) description
 
-# Bike
+### Bike
 
-# Caiman
+### Caiman
 
-# Cannibal King
+### Cannibal King
 
-# Crocodile
+### Crocodile
 
-# Desert Taratula
+### Desert Taratula
 
-# Desert Taratula Large
+### Desert Taratula Large
 
-# Elk
+### Elk
 
-# Frog
+### Frog
 
-# Hyena
+### Hyena
 
-# Larva
+### Larva
 
-# Motor Boat
+### Motor Boat
 
-# Murk Eel
+### Murk Eel
 
-# Piranha
+### Piranha
 
-# Polar Worg Bear
+### Polar Worg Bear
 
-# Rat
+### Rat
 
-# Raven
+### Raven
 
-# Root Tentacle
+### Root Tentacle
 
-# Safari Jeep
+### Safari Jeep
 
-# Seagull
+### Seagull
 
-# Spider
+### Spider
 
-# Underlord
+### Underlord
 
-# Vasko Whale
+### Vasko Whale
 
-# Wastewalker
+### Wastewalker
 
-# Werewolf
+### Werewolf
 
-# White Raven
+### White Raven
 
-# Worg Bear
+### Worg Bear
