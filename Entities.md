@@ -106,6 +106,7 @@ Unknown.
 
 ### Panda
 Unknown.
+[Panda Paw](https://github.com/Sheumais/Tameless/wiki/Item-drops#panda-paw)
 
 ### Piranha
 Found in Jungle Waters.
