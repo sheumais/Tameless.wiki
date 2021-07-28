@@ -1,1 +1,1 @@
-# List of NPCs including their location and role.
+# List of NPCs and their location.
