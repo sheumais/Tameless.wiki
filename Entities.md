@@ -103,6 +103,9 @@ Found in Swamp waters.
 ### Murk Eel
 Found in Jungle waters.
 
+### Nanook
+Found in Nanook's cave in the Snow. [Dungeon]
+
 ### Ocelot
 Unknown.
 [Ocelot Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#ocelot-tail)
