@@ -1,4 +1,4 @@
-# List of Items
+# List of Items Drops from Animals
 
 ### Alligator Leather
 ![Alligator Leather](https://github.com/Sheumais/Tameless/blob/main/Item%20Drops/alligator_leather.png)
