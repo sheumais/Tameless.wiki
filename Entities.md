@@ -2,6 +2,9 @@
 
 ## A list of all the entities in the world, as well as an example image, location(s) description and list of drops.
 
+### A.G.R.O. Facility Guard
+Found at A.G.R.O. Facility in Marshes. (Accessed via Road Bridge)
+
 ### Alligator // Crocodile (Interchangeably used in RP Files)
 Found in Jungle, Wetlands and Marshlands waters.
 [Alligator Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#alligator-leather)
