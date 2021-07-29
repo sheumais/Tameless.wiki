@@ -1,4 +1,5 @@
 # List of Scrap Items from containers
+## Each is worth $0.5
 
 ### Bottle
 ![Bottle](https://github.com/Sheumais/Tameless/blob/main/Scrap/bottle.png)
