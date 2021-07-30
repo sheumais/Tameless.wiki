@@ -49,9 +49,8 @@ Found in Pines Forest.
 Found in Ewukah Village in Snow.
 [Ewukah Whale Fat](https://github.com/Sheumais/Tameless/wiki/Item-drops#ewukah-whale-fat)
 
-### Frog
-Found mainly in Swamp.
-[Frog Leg](https://github.com/Sheumais/Tameless/wiki/Item-drops#frog-leg)
+### Fish (Vanilla)
+Found in Rivers.
 
 ### Feral Dog
 Found in Pine Forest.
@@ -64,6 +63,10 @@ Found in Pine Forest.
 ### Fox
 Found in Pine Forest.
 [Fox Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#fox-tail)
+
+### Frog
+Found mainly in Swamp.
+[Frog Leg](https://github.com/Sheumais/Tameless/wiki/Item-drops#frog-leg)
 
 ### Hiker
 Found in Pine Forest.
@@ -190,6 +193,9 @@ Found on ice sheets in the Snow.
 
 ### Werewolf
 Unknown.
+
+### Witch Doctor
+Found in the secret cave in the Swamp.
 
 ### White Raven
 Found around the Bird walkway.
