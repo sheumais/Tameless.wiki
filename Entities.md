@@ -30,6 +30,9 @@ Unknown. Possibly located in Jungle.
 Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
 
+### Desert Raider
+Found on the hill above the Gold Mine in the Pine Forest.
+
 ### Desert Taratula
 Found in Desert.
 [Taratula Chitin](https://github.com/Sheumais/Tameless/wiki/Item-drops#taratula-chitin)
