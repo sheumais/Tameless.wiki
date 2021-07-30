@@ -12,10 +12,6 @@ Found in Jungle, Wetlands and Marshlands waters.
 ### Bike
 Found in bike shops around the world. One at spawn next to tourist center. (Currently unavailable)
 
-### Bat
-Unknown.
-[Bat Ears](https://github.com/Sheumais/Tameless/wiki/Item-drops#bat-ears)
-
 ### Caiman
 Found on land in the Jungle, Wetlands and Marshlands.
 [Caiman Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#caiman-leather)
@@ -65,6 +61,9 @@ Found in Pine Forest.
 ### Fox
 Found in Pine Forest.
 [Fox Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#fox-tail)
+
+### Hiker
+Found in Pine Forest.
 
 ### Hyena
 Unknown.
@@ -130,6 +129,9 @@ Found in Snow Highlands.
 
 ### Propane Tank
 Found in most places.
+
+### Rabid Bat
+[Bat Ears](https://github.com/Sheumais/Tameless/wiki/Item-drops#bat-ears)
 
 ### Rat
 Unknown.
