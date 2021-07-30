@@ -16,15 +16,11 @@ Found in bike shops around the world. One at spawn next to tourist center. (Curr
 Found on land in the Jungle, Wetlands and Marshlands.
 [Caiman Leather](https://github.com/Sheumais/Tameless/wiki/Item-drops#caiman-leather)
 
-***
-
-### Cannibal
-Found in the Jungle in various forms such as Cannibals, Children of the Moon.
-
-***
-
 ### Cannibal King
 Unknown. Possibly located in Jungle.
+
+### Child of Moon
+Found in the Jungle.
 
 ### Crazed Hiker
 Found in a Valley in Pine Forest.
@@ -71,6 +67,9 @@ Found mainly in Swamp.
 ### Hiker
 Found in Pine Forest.
 
+### Hunter of Sun
+Found in the Sun Temple Village in the Jungle.
+
 ### Hyena
 Unknown.
 [Hyena Hide](https://github.com/Sheumais/Tameless/wiki/Item-drops#hyena-hide)
@@ -98,9 +97,12 @@ Found in Jungle, Swamp and Mangroves.
 Found in Jungle.
 [Larva Goo](https://github.com/Sheumais/Tameless/wiki/Item-drops#larva-goo)
 
-### Mangrove Pig
+### Mangrova Pig
 Found in Mangrove Waters.
-[Mangrove Pig Snout](https://github.com/Sheumais/Tameless/wiki/Item-drops#mangrove-pig-snout)
+[Mangrova Pig Snout](https://github.com/Sheumais/Tameless/wiki/Item-drops#mangrove-pig-snout)
+
+### Mangrova Piglet
+Found in Mangrove Waters.
 
 ### Motor Boat
 Unknown.
@@ -157,6 +159,10 @@ Unknown. Teasers at spawn.
 Found at beach locations around the map.
 [Gull Beak](https://github.com/Sheumais/Tameless/wiki/Item-drops#gull-beak)
 
+### Sea Turtle
+Found in Mangrove waters.
+[Turtle Shell](https://github.com/Sheumais/Tameless/wiki/Item-drops#turtle-shell)
+
 ***
 
 ## Skeletons
@@ -176,16 +182,15 @@ Found in Snow.
 ### Spider
 Unknown.
 
-### Turtle
-Found in Mangrove waters.
-[Turtle Shell](https://github.com/Sheumais/Tameless/wiki/Item-drops#turtle-shell)
-
 ### Underlord
 Found in a cave in the Snow.
 
 ### Vasko Whale
 Found in the waters next to spawn.
 Aqua Essence (Unavailable currently)
+
+### Warrior of Sun
+Found at the Sun Temple in the Jungle.
 
 ### Wastewalker
 Found on ice sheets in the Snow.
