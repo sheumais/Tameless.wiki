@@ -41,9 +41,14 @@ Found in Desert.
 Found in Pines Forest.
 [Elk Antlers](https://github.com/Sheumais/Tameless/wiki/Item-drops#elk-antlers)
 
-### Ewukah Whale Hunter
+### Ewukah Fox
+
+### Ewukah Whaler
 Found in Ewukah Village in Snow.
 [Ewukah Whale Fat](https://github.com/Sheumais/Tameless/wiki/Item-drops#ewukah-whale-fat)
+
+### Ewukah Hunter
+Found in Ewukah Village in Snow.
 
 ### Fish (Vanilla)
 Found in Rivers.
@@ -92,6 +97,8 @@ Found in Jungle, Swamp and Mangroves.
 
 ***
 
+### K2 Guard
+Found in the Snow.
 
 ### Larva
 Found in Jungle.
