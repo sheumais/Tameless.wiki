@@ -26,8 +26,11 @@ Found in the Jungle.
 Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
 
+### Dark Crawler
+Found in the Cannibal cave in the Jungle.
+
 ### Dark One
-Found in caves in the Jungle.
+Found in the Cannibal cave in the Jungle.
 
 ### Desert Raider
 Found on the hill above the Gold Mine in the Pine Forest.
@@ -45,6 +48,7 @@ Found in Pines Forest.
 [Elk Antlers](https://github.com/Sheumais/Tameless/wiki/Item-drops#elk-antlers)
 
 ### Ewukah Fox
+Found in Ewukah Village in Snow.
 
 ### Ewukah Whaler
 Found in Ewukah Village in Snow.
