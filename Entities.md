@@ -82,6 +82,9 @@ Found mainly in Swamp.
 ### Hiker
 Found in Pine Forest.
 
+### Hogjockey
+Found in the Pinebilly settlement in the Pine Forest.
+
 ### Hunter of Sun
 Found in the Sun Temple Village in the Jungle.
 
@@ -141,7 +144,14 @@ Unknown.
 Unknown.
 [Panda Paw](https://github.com/Sheumais/Tameless/wiki/Item-drops#panda-paw)
 
-### Pinebilly
+### Pinebilly Archer
+Found in the Pinebilly settlement in the Pine Forest.
+
+### Pinebilly Cutter
+Found in the Pinebilly settlement in the Pine Forest.
+
+### Pinebilly Prospect
+Found in the Pinebilly settlement in the Pine Forest.
 
 ### Piranha
 Found in Jungle Waters.
