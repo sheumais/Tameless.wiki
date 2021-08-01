@@ -1,4 +1,5 @@
-A selection of images taken using shaders, [such as BSL](https://bitslablab.com/bslshaders/), which capture the beauty of Tameless World.
+# A selection of images taken using shaders, [such as BSL](https://bitslablab.com/bslshaders/), which capture the beauty of Tameless World.
+### Photos are copyrighted! No stealing.
 ![](https://github.com/Sheumais/Tameless/blob/main/Gallery/Alligator_Epicademy.png)
 Credit to Epicademy
 
@@ -24,4 +25,3 @@ Credit to Epicademy
 ![](https://github.com/Sheumais/Tameless/blob/main/Gallery/Snow.png)
 ![](https://github.com/Sheumais/Tameless/blob/main/Gallery/TempleOfAscension.ong)
 ![](https://github.com/Sheumais/Tameless/blob/main/Gallery/Whale.png)
-Credit to TheMrPancake
