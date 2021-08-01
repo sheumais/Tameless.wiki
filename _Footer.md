@@ -1,1 +1,1 @@
-Found a problem or have a suggestion? Create an issue.
+Found a problem or have a suggestion? Create an issue. [Homepage](https://github.com/Sheumais/Tameless/wiki/Home)
