@@ -22,6 +22,9 @@ Unknown. Possibly located in Jungle.
 ### Child of Moon
 Found in the Jungle.
 
+### Child of Sun
+Found in the Jungle.
+
 ### Crazed Hiker
 Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
@@ -205,9 +208,6 @@ Found in a cave in the Snow.
 ### Vasko Whale
 Found in the waters next to spawn.
 Aqua Essence (Unavailable currently)
-
-### Warrior of Sun
-Found at the Sun Temple in the Jungle.
 
 ### Wastewalker
 Found on ice sheets in the Snow.
