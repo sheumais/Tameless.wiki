@@ -4,7 +4,7 @@
 
 ### A.G.R.O. Facility Guard
 Found at A.G.R.O. Facility in Marshes. (Accessed via Road Bridge)
-![Image of A.G.R.O. Facility Guard](https://github.com/Sheumais/Tameless/blob/main/Portraits/agro_guard.png)
+# ![Image of A.G.R.O. Facility Guard](https://github.com/Sheumais/Tameless/blob/main/Portraits/agro_guard.png)
 
 ### Alligator // Crocodile (Interchangeably used in RP Files)
 Found in Jungle, Wetlands and Marshlands waters.
