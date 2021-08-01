@@ -26,6 +26,9 @@ Found in the Jungle.
 Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
 
+### Dark One
+Found in caves in the Jungle.
+
 ### Desert Raider
 Found on the hill above the Gold Mine in the Pine Forest.
 
@@ -76,7 +79,7 @@ Found in Pine Forest.
 Found in the Sun Temple Village in the Jungle.
 
 ### Hyena
-Unknown.
+Found in the Desert.
 [Hyena Hide](https://github.com/Sheumais/Tameless/wiki/Item-drops#hyena-hide)
 
 ***
@@ -131,6 +134,8 @@ Unknown.
 Unknown.
 [Panda Paw](https://github.com/Sheumais/Tameless/wiki/Item-drops#panda-paw)
 
+### Pinebilly
+
 ### Piranha
 Found in Jungle Waters.
 [Piranha Skeleton](https://github.com/Sheumais/Tameless/wiki/Item-drops#piranha-skeleton)
@@ -155,6 +160,12 @@ Unknown.
 Found around the Bird walkway.
 [Black Raven Feather](https://github.com/Sheumais/Tameless/wiki/Item-drops#black-raven-feather)
 
+### Rice Watcher
+Found at the Rice Fields.
+
+### Rice Farmer
+Found at the Rice Fields.
+
 ### Root Tentacle
 Found in Jungle.
 [Twisting Root](https://github.com/Sheumais/Tameless/wiki/Item-drops#twisting-root)
@@ -170,13 +181,8 @@ Found at beach locations around the map.
 Found in Mangrove waters.
 [Turtle Shell](https://github.com/Sheumais/Tameless/wiki/Item-drops#turtle-shell)
 
-***
-
-## Skeletons
-
-Currently there are many skeletons. TODO: Compile list
-
-***
+### Skeleton Sprinter
+Found in the Cannibal cave in the Jungle.
 
 ### Snow Fox
 Found in Snow.
@@ -203,7 +209,7 @@ Found at the Sun Temple in the Jungle.
 Found on ice sheets in the Snow.
 [Wastewalker Ivory](https://github.com/Sheumais/Tameless/wiki/Item-drops#wastewalker-ivory)
 
-### Werewolf
+### Werewolf (See Crazed Hiker)
 Unknown.
 
 ### Witch Doctor
