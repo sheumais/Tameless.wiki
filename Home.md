@@ -1,4 +1,4 @@
-# Welcome to the (unofficial) Tameless wiki!
+# Welcome to my Tameless wiki!
 Join the server with play.tameless.world\
 [Tameless World Twitter](https://twitter.com/TamelessWorld)
 > [Entities](https://github.com/Sheumais/Tameless/wiki/Entities)\
