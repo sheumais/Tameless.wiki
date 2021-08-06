@@ -170,7 +170,7 @@ Found in Nanook's cave in the Snow. [Dungeon]
 
 ### Ocelot
 Unknown.
-# [Ocelot Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#ocelot-tail)
+[Ocelot Tail](https://github.com/Sheumais/Tameless/wiki/Item-drops#ocelot-tail)
 
 ### Panda
 Unknown.
