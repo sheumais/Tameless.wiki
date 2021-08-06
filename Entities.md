@@ -180,6 +180,9 @@ Unknown.
 Found in the Pinebilly settlement in the Pine Forest.
 # ![Image of Pinebilly Archer](https://github.com/Sheumais/Tameless/blob/main/Portraits/pinebilly_archer.png)
 
+### Pinebilly Chaplain
+Found in a building in the Pine Forest.
+
 ### Pinebilly Cutter
 Found in the Pinebilly settlement in the Pine Forest.
 # ![Image of Pinebilly Cutter](https://github.com/Sheumais/Tameless/blob/main/Portraits/pinebilly_cutter.png)
