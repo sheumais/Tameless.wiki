@@ -48,7 +48,7 @@ Found on the hill above the Gold Mine in the Pine Forest.
 
 ### Desert Taratula
 Found in Desert.
-# [Taratula Chitin](https://github.com/Sheumais/Tameless/wiki/Item-drops#taratula-chitin)
+[Taratula Chitin](https://github.com/Sheumais/Tameless/wiki/Item-drops#taratula-chitin)
 
 ### Desert Taratula Large
 Found in Desert.
