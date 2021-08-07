@@ -30,6 +30,9 @@ Found in the Jungle.
 Found in the Jungle.
 # ![Image of Child of Sun](https://github.com/Sheumais/Tameless/blob/main/Portraits/child_of_sun.png)
 
+### Convict
+Found in Muckmire Prison.
+
 ### Crazed Hiker
 Found in a Valley in Pine Forest.
 [Skin Fur Sample](https://github.com/Sheumais/Tameless/wiki/Item-drops#skin-fur-sample)
@@ -162,7 +165,7 @@ Found in Swamp waters.
 # ![Image of Muckdiver](https://github.com/Sheumais/Tameless/blob/main/Portraits/muckdiver.png)
 
 ### Murk Eel
-Found in Jungle waters.
+Found in Jungle and Swamp waters.
 # ![Image of Murk Eel](https://github.com/Sheumais/Tameless/blob/main/Portraits/murk_eel.png)
 
 ### Nanook
@@ -203,6 +206,9 @@ Found in Snow Highlands and Ice Sheets.
 ### Polar Worg Bear
 Found in Snow Highlands.
 # ![Image of Polar Worg Bear](https://github.com/Sheumais/Tameless/blob/main/Portraits/polar_worg_bear.png)
+
+### Prison Guard
+Found in Muckmire Prison.
 
 ### Propane Tank
 Found in most places.
