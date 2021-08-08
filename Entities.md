@@ -291,7 +291,7 @@ Found around the Bird walkway.
 # ![Image of White Raven](https://github.com/Sheumais/Tameless/blob/main/Portraits/white_raven.png)
 
 ### Witch Doctor
-Found in the secret cave in the Swamp.
+Found in the Swamp.
 # ![Image of Witch Doctor](https://github.com/Sheumais/Tameless/blob/main/Portraits/witch_doctor.png)
 
 ### Worg Bear
