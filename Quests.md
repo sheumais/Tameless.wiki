@@ -16,7 +16,7 @@ Kill Rick Taylor\
 Find the girl\
 Go to the end of the waterway\
 Go to Paige Hughes\
-Return to Erik Andersson\
+Return to Erik Andersson
 
 # [Chest of Papapua]
 Make your way to the mangroves to meet Erik Andersson\
