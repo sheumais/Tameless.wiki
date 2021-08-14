@@ -1,5 +1,5 @@
 # [Marshlands Story Quest]
-Talk to Director Vincent in the academy
+Talk to Director Vincent in the academy \n
 Go meet Edith Hopper via the staircase in the northwest corner on the second floor
 Head to the docks and meet Erik Andersson
 Jump into the boat
