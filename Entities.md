@@ -102,6 +102,10 @@ Found mainly in Swamp.
 ### Hiker
 Found in Pine Forest.
 
+### Hog
+Found in the Pinebilly settlement in the Pine Forest.
+# ![Image of Hog](https://github.com/Sheumais/Tameless/blob/main/Portraits/hog.png)
+
 ### Hogjockey
 Found in the Pinebilly settlement in the Pine Forest.
 # ![Image of Hogjockey](https://github.com/Sheumais/Tameless/blob/main/Portraits/hogjockey.png)
